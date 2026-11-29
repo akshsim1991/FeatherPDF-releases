@@ -1,20 +1,20 @@
 {
-  "version": "2026.11.28",
-  "date": "28 November 2026",
-  "notes": "New toolbar buttons (thumbnails, print, fit, night colours, full screen; Share on the Mac); Ctrl/Cmd+R turns the page shown on both; on the Mac: Word, Excel and PowerPoint to PDF and the Delete header and footer window.",
+  "version": "2026.11.29",
+  "date": "29 November 2026",
+  "notes": "PDF to PowerPoint; Scan to PDF from your scanner; Blur out text and pictures; a Create PDF button in Word, Excel and PowerPoint (Windows) and Open in Feather PDF when printing (Mac); Find sensitive information now finds names, addresses, card and ID numbers. All on your device.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-Setup-2026.11.28.exe",
-    "size": 13113997,
-    "sha256": "63bc3863f8a04400e492ae6aec828080472e096177fbc43d72cdafa9ca57ac71",
-    "version": "2026.11.28",
-    "notes": "New toolbar buttons (thumbnails, print, fit, night colours, full screen; Share on the Mac); Ctrl/Cmd+R turns the page shown on both; on the Mac: Word, Excel and PowerPoint to PDF and the Delete header and footer window."
+    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-Setup-2026.11.29.exe",
+    "size": 13553016,
+    "sha256": "ca95ef5648aaa71d890a804fb405c04b74df3a519058b9775ff7e3fa24cca999",
+    "version": "2026.11.29",
+    "notes": "PDF to PowerPoint; Scan to PDF from your scanner; Blur out text and pictures; a Create PDF button in Word, Excel and PowerPoint (Windows) and Open in Feather PDF when printing (Mac); Find sensitive information now finds names, addresses, card and ID numbers. All on your device."
   },
   "mac": {
-    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.11.28-mac.dmg",
-    "size": 12109299,
-    "sha256": "d12fa78a69bcfb07ac79478a19769b9c80d8d9419d97638fd2ec9508a8ed4292",
-    "version": "2026.11.28",
-    "notes": "New toolbar buttons (thumbnails, print, fit, night colours, full screen; Share on the Mac); Ctrl/Cmd+R turns the page shown on both; on the Mac: Word, Excel and PowerPoint to PDF and the Delete header and footer window."
+    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.11.29-mac.dmg",
+    "size": 12335631,
+    "sha256": "ed44f529e92a7aee184ccc14face80511d7a1063aa945f3b29a2cf16ec4b0fce",
+    "version": "2026.11.29",
+    "notes": "PDF to PowerPoint; Scan to PDF from your scanner; Blur out text and pictures; a Create PDF button in Word, Excel and PowerPoint (Windows) and Open in Feather PDF when printing (Mac); Find sensitive information now finds names, addresses, card and ID numbers. All on your device."
   },
   "android": {
     "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.11.27-android.apk",
