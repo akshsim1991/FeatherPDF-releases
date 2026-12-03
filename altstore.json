@@ -9,28 +9,31 @@
       "bundleIdentifier": "com.featherpdf.ios",
       "developerName": "Feather PDF",
       "subtitle": "A fast, free PDF reader and editor.",
-      "localizedDescription": "Read, find, edit text and equations, highlight, draw, add notes, turn and delete pages, and manage the PDF files on your iPhone. No account, no tracking.",
+      "localizedDescription": "Read, find, edit text and equations, highlight, draw, add notes, blur out and redact, scan with the camera, export to PowerPoint and Word, turn and delete pages, and manage the PDF files on your iPhone. Everything on the device. No account, no tracking.",
       "iconURL": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/ios-icon.png",
       "tintColor": "C62828",
-      "version": "2.28.0",
+      "version": "2026.12.31",
       "versionDate": "2026-12-03",
-      "versionDescription": "iPhone and iPad: Search for PDF files on your iPhone and a PDF file manager (rename, move, duplicate, delete...); recent documents open again; new versions download at once.",
-      "downloadURL": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2.28.0-ios.ipa",
-      "size": 4490429,
+      "versionDescription": "2026.12.03.1: Scan to PDF with the camera, Blur out for text and pictures, Export as PowerPoint, Word or pictures, and Find sensitive information with redaction, on Android and iPhone/iPad. Everything on the device.",
+      "downloadURL": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.03.1-ios.ipa",
+      "size": 4605919,
       "versions": [
         {
-          "version": "2.28.0",
+          "version": "2026.12.31",
+          "buildVersion": "2026.12.31",
           "date": "2026-12-03",
-          "localizedDescription": "iPhone and iPad: Search for PDF files on your iPhone and a PDF file manager (rename, move, duplicate, delete...); recent documents open again; new versions download at once.",
-          "downloadURL": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2.28.0-ios.ipa",
-          "size": 4490429,
-          "sha256": "237553c94d2f0fed721757b9936eb4afe310229e796619c11abaf72d7f71c3a6",
+          "localizedDescription": "2026.12.03.1: Scan to PDF with the camera, Blur out for text and pictures, Export as PowerPoint, Word or pictures, and Find sensitive information with redaction, on Android and iPhone/iPad. Everything on the device.",
+          "downloadURL": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.03.1-ios.ipa",
+          "size": 4605919,
+          "sha256": "4c391fbb382c9d1a982e83120f0a9a57448e919b673b904127577b498b89ab32",
           "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSCameraUsageDescription": "Feather PDF uses the camera to scan pages into a PDF. The pictures stay on your device."
+        }
       }
     }
   ],
