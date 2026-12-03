@@ -1,20 +1,20 @@
 {
-  "version": "2026.11.29",
-  "date": "29 November 2026",
-  "notes": "PDF to PowerPoint; Scan to PDF from your scanner; Blur out text and pictures; a Create PDF button in Word, Excel and PowerPoint (Windows) and Open in Feather PDF when printing (Mac); Find sensitive information now finds names, addresses, card and ID numbers. All on your device.",
+  "version": "2026.12.03",
+  "date": "3 December 2026",
+  "notes": "With two pages in Fit page, the mouse wheel now turns a whole spread at a time (as single pages turn); on the Mac, single pages also turn with the wheel.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-Setup-2026.11.29.exe",
-    "size": 13553016,
-    "sha256": "ca95ef5648aaa71d890a804fb405c04b74df3a519058b9775ff7e3fa24cca999",
-    "version": "2026.11.29",
-    "notes": "PDF to PowerPoint; Scan to PDF from your scanner; Blur out text and pictures; a Create PDF button in Word, Excel and PowerPoint (Windows) and Open in Feather PDF when printing (Mac); Find sensitive information now finds names, addresses, card and ID numbers. All on your device."
+    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-Setup-2026.12.03.exe",
+    "size": 13553027,
+    "sha256": "cf76f6860b85e696658ec94801c98b02e2f50a3f382faa8ede833abf0b38a622",
+    "version": "2026.12.03",
+    "notes": "With two pages in Fit page, the mouse wheel now turns a whole spread at a time (as single pages turn); on the Mac, single pages also turn with the wheel."
   },
   "mac": {
-    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.11.29-mac.dmg",
-    "size": 12335631,
-    "sha256": "ed44f529e92a7aee184ccc14face80511d7a1063aa945f3b29a2cf16ec4b0fce",
-    "version": "2026.11.29",
-    "notes": "PDF to PowerPoint; Scan to PDF from your scanner; Blur out text and pictures; a Create PDF button in Word, Excel and PowerPoint (Windows) and Open in Feather PDF when printing (Mac); Find sensitive information now finds names, addresses, card and ID numbers. All on your device."
+    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.03-mac.dmg",
+    "size": 12344523,
+    "sha256": "8496c73c34f588353bc536a3833f0b85c9532e07045ebb0b56f4ee771d3efd26",
+    "version": "2026.12.03",
+    "notes": "With two pages in Fit page, the mouse wheel now turns a whole spread at a time (as single pages turn); on the Mac, single pages also turn with the wheel."
   },
   "android": {
     "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.11.27-android.apk",
