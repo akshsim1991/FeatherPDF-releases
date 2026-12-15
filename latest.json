@@ -24,11 +24,11 @@
     "notes": "Editing fixes: pictures move in PDFs printed from Chrome, shadows and small built-in pictures stay with their boxes, edited paragraphs keep their place, tables keep their words. Everything on the device."
   },
   "ios": {
-    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.03.1-ios.ipa",
-    "size": 4605919,
-    "sha256": "4c391fbb382c9d1a982e83120f0a9a57448e919b673b904127577b498b89ab32",
-    "version": "2026.12.03.1",
-    "notes": "Scan to PDF with the camera, Blur out for text and pictures, Export as PowerPoint, Word or pictures, and Find sensitive information with redaction, on Android and iPhone/iPad. Everything on the device."
+    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.15-ios.ipa",
+    "size": 4655779,
+    "sha256": "743202edee3c09b6d69c14d6fd064907953ebe399c121cfaba25301dc97e0959",
+    "version": "2026.12.15",
+    "notes": "Editing fixes: pictures move in PDFs printed from Chrome, shadows and small built-in pictures stay with their boxes, edited paragraphs keep their place, tables keep their words. Everything on the device."
   },
   "android32": {
     "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.15-android-32bit.apk",

@@ -3,16 +3,16 @@
 A fast, free PDF reader and editor for Windows, macOS, Android, iPhone and iPad. Everything happens on your own device: no account,
 no cloud service, no tracking. Free to use and share, always.
 
-**Newest: version 2026.12.15** (Windows 2026.12.15, macOS 2026.12.15, Android 2026.12.15, iPhone and iPad 2026.12.03.1)
+**Newest: version 2026.12.15** (Windows 2026.12.15, macOS 2026.12.15, Android 2026.12.15, iPhone and iPad 2026.12.15)
 
-- Windows 7 SP1, 8.1, 10 and 11 (64-bit): [FeatherPDF-Setup-2026.12.15.exe](https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-Setup-2026.12.15.exe) (or from the mirror: [FeatherPDF-Setup-2026.12.15.exe](https://cdn.jsdelivr.net/gh/akshsim1991/FeatherPDF-releases@e9901a222412c575cea5ac9a5a3a69566dd071d4/FeatherPDF-Setup-2026.12.15.exe))
-- macOS 11 or later (Apple silicon and Intel): [FeatherPDF-2026.12.15-mac.dmg](https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.15-mac.dmg) (or from the mirror: [FeatherPDF-2026.12.15-mac.dmg](https://cdn.jsdelivr.net/gh/akshsim1991/FeatherPDF-releases@e9901a222412c575cea5ac9a5a3a69566dd071d4/FeatherPDF-2026.12.15-mac.dmg))
-- Android 7 or later (phones and tablets): [FeatherPDF-2026.12.15-android.apk](https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.15-android.apk) (or from the mirror: [FeatherPDF-2026.12.15-android.apk](https://cdn.jsdelivr.net/gh/akshsim1991/FeatherPDF-releases@e9901a222412c575cea5ac9a5a3a69566dd071d4/FeatherPDF-2026.12.15-android.apk)). Open the
+- Windows 7 SP1, 8.1, 10 and 11 (64-bit): [FeatherPDF-Setup-2026.12.15.exe](https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-Setup-2026.12.15.exe) (or from the mirror: [FeatherPDF-Setup-2026.12.15.exe](https://cdn.jsdelivr.net/gh/akshsim1991/FeatherPDF-releases@RELEASE/FeatherPDF-Setup-2026.12.15.exe))
+- macOS 11 or later (Apple silicon and Intel): [FeatherPDF-2026.12.15-mac.dmg](https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.15-mac.dmg) (or from the mirror: [FeatherPDF-2026.12.15-mac.dmg](https://cdn.jsdelivr.net/gh/akshsim1991/FeatherPDF-releases@RELEASE/FeatherPDF-2026.12.15-mac.dmg))
+- Android 7 or later (phones and tablets): [FeatherPDF-2026.12.15-android.apk](https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.15-android.apk) (or from the mirror: [FeatherPDF-2026.12.15-android.apk](https://cdn.jsdelivr.net/gh/akshsim1991/FeatherPDF-releases@RELEASE/FeatherPDF-2026.12.15-android.apk)). Open the
   downloaded file; Android asks once whether your browser or file app may install apps. For an older phone that says
-  the app is not compatible, take the 32-bit one: [FeatherPDF-2026.12.15-android-32bit.apk](https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.15-android-32bit.apk) (mirror: [FeatherPDF-2026.12.15-android-32bit.apk](https://cdn.jsdelivr.net/gh/akshsim1991/FeatherPDF-releases@e9901a222412c575cea5ac9a5a3a69566dd071d4/FeatherPDF-2026.12.15-android-32bit.apk)). The Android
+  the app is not compatible, take the 32-bit one: [FeatherPDF-2026.12.15-android-32bit.apk](https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.15-android-32bit.apk) (mirror: [FeatherPDF-2026.12.15-android-32bit.apk](https://cdn.jsdelivr.net/gh/akshsim1991/FeatherPDF-releases@RELEASE/FeatherPDF-2026.12.15-android-32bit.apk)). The Android
   app reads, finds, edits text, highlights, draws, adds notes, blurs out and redacts, scans with the camera, exports to
   PowerPoint and Word, turns and deletes pages, and saves.
-- iPhone and iPad (iOS 15 or later): [FeatherPDF-2026.12.03.1-ios.ipa](https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.03.1-ios.ipa) (or from the mirror: [FeatherPDF-2026.12.03.1-ios.ipa](https://cdn.jsdelivr.net/gh/akshsim1991/FeatherPDF-releases@e9901a222412c575cea5ac9a5a3a69566dd071d4/FeatherPDF-2026.12.03.1-ios.ipa)), installed from a
+- iPhone and iPad (iOS 15 or later): [FeatherPDF-2026.12.15-ios.ipa](https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.15-ios.ipa) (or from the mirror: [FeatherPDF-2026.12.15-ios.ipa](https://cdn.jsdelivr.net/gh/akshsim1991/FeatherPDF-releases@RELEASE/FeatherPDF-2026.12.15-ios.ipa)), installed from a
   Mac: see below.
 
 Privacy: nothing is collected; see [PRIVACY.md](PRIVACY.md).
@@ -32,7 +32,7 @@ from the Mac the same way as the first time (the app shares the downloaded file 
 Feather PDF for iPhone is not in the App Store: a Mac puts it on the iPhone, signed with your own Apple ID (a free
 one will do).
 
-1. Download FeatherPDF-2026.12.03.1-ios.ipa on the Mac, and connect the iPhone to the Mac with a cable (tap Trust on the iPhone if asked).
+1. Download FeatherPDF-2026.12.15-ios.ipa on the Mac, and connect the iPhone to the Mac with a cable (tap Trust on the iPhone if asked).
 2. Install it with **Sideloadly** (sideloadly.io): drop the .ipa on Sideloadly, type your Apple ID, press Start.
    Or with **AltStore** (altstore.io): run AltServer on the Mac, install AltStore on the iPhone from it, then open the
    .ipa in AltStore (My Apps, +).
