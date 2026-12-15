@@ -13,7 +13,7 @@
       "iconURL": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/ios-icon.png",
       "tintColor": "C62828",
       "version": "2026.12.31",
-      "versionDate": "2026-12-03",
+      "versionDate": "2026-12-15",
       "versionDescription": "2026.12.03.1: Scan to PDF with the camera, Blur out for text and pictures, Export as PowerPoint, Word or pictures, and Find sensitive information with redaction, on Android and iPhone/iPad. Everything on the device.",
       "downloadURL": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.03.1-ios.ipa",
       "size": 4605919,
@@ -21,7 +21,7 @@
         {
           "version": "2026.12.31",
           "buildVersion": "2026.12.31",
-          "date": "2026-12-03",
+          "date": "2026-12-15",
           "localizedDescription": "2026.12.03.1: Scan to PDF with the camera, Blur out for text and pictures, Export as PowerPoint, Word or pictures, and Find sensitive information with redaction, on Android and iPhone/iPad. Everything on the device.",
           "downloadURL": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.03.1-ios.ipa",
           "size": 4605919,

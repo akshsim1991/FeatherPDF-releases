@@ -1,13 +1,13 @@
 {
-  "version": "2026.12.03.1",
-  "date": "3 December 2026",
-  "notes": "Scan to PDF with the camera, Blur out for text and pictures, Export as PowerPoint, Word or pictures, and Find sensitive information with redaction, on Android and iPhone/iPad. Everything on the device.",
+  "version": "2026.12.15",
+  "date": "15 December 2026",
+  "notes": "Editing fixes: pictures move in PDFs printed from Chrome, shadows and small built-in pictures stay with their boxes, edited paragraphs keep their place, tables keep their words. Everything on the device.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-Setup-2026.12.03.exe",
-    "size": 13553027,
-    "sha256": "cf76f6860b85e696658ec94801c98b02e2f50a3f382faa8ede833abf0b38a622",
-    "version": "2026.12.03",
-    "notes": "With two pages in Fit page, the mouse wheel now turns a whole spread at a time (as single pages turn); on the Mac, single pages also turn with the wheel."
+    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-Setup-2026.12.15.exe",
+    "size": 13608788,
+    "sha256": "aa0e92aaf5371fff6d2e00393e3df22b4832caa0e0bf9e3fec196233877fa4e1",
+    "version": "2026.12.15",
+    "notes": "Editing fixes: pictures move in PDFs printed from Chrome, shadows and small built-in pictures stay with their boxes, edited paragraphs keep their place, tables keep their words. Everything on the device."
   },
   "mac": {
     "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.03-mac.dmg",
