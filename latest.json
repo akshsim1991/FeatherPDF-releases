@@ -17,11 +17,11 @@
     "notes": "Editing fixes: pictures move in PDFs printed from Chrome, shadows and small built-in pictures stay with their boxes, edited paragraphs keep their place, tables keep their words. Everything on the device."
   },
   "android": {
-    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.03.1-android.apk",
-    "size": 9805737,
-    "sha256": "2bbba91f3bdfbe8b7a9eb0530438377e62d934498b243152953dfd36c8a2596a",
-    "version": "2026.12.03.1",
-    "notes": "Scan to PDF with the camera, Blur out for text and pictures, Export as PowerPoint, Word or pictures, and Find sensitive information with redaction, on Android and iPhone/iPad. Everything on the device."
+    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.15-android.apk",
+    "size": 9904037,
+    "sha256": "66caad860e4cc5edc328092bbf5d8416c6d254b7ac904cab08120a694d522acc",
+    "version": "2026.12.15",
+    "notes": "Editing fixes: pictures move in PDFs printed from Chrome, shadows and small built-in pictures stay with their boxes, edited paragraphs keep their place, tables keep their words. Everything on the device."
   },
   "ios": {
     "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.03.1-ios.ipa",
@@ -31,10 +31,10 @@
     "notes": "Scan to PDF with the camera, Blur out for text and pictures, Export as PowerPoint, Word or pictures, and Find sensitive information with redaction, on Android and iPhone/iPad. Everything on the device."
   },
   "android32": {
-    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.03.1-android-32bit.apk",
-    "size": 6845883,
-    "sha256": "6c3d6d913606e17da5d28f1b905bf85203d6e53e057284a2ccbd5547acc53365",
-    "version": "2026.12.03.1",
-    "notes": "Scan to PDF with the camera, Blur out for text and pictures, Export as PowerPoint, Word or pictures, and Find sensitive information with redaction, on Android and iPhone/iPad. Everything on the device."
+    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.15-android-32bit.apk",
+    "size": 6911415,
+    "sha256": "9f7c82b14db242e80ef5c793086bfa98ab00d8ec8552a5b3c96ad43229ab837c",
+    "version": "2026.12.15",
+    "notes": "Editing fixes: pictures move in PDFs printed from Chrome, shadows and small built-in pictures stay with their boxes, edited paragraphs keep their place, tables keep their words. Everything on the device."
   }
 }
