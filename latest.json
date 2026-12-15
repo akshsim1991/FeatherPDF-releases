@@ -10,11 +10,11 @@
     "notes": "Editing fixes: pictures move in PDFs printed from Chrome, shadows and small built-in pictures stay with their boxes, edited paragraphs keep their place, tables keep their words. Everything on the device."
   },
   "mac": {
-    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.03-mac.dmg",
-    "size": 12344523,
-    "sha256": "8496c73c34f588353bc536a3833f0b85c9532e07045ebb0b56f4ee771d3efd26",
-    "version": "2026.12.03",
-    "notes": "With two pages in Fit page, the mouse wheel now turns a whole spread at a time (as single pages turn); on the Mac, single pages also turn with the wheel."
+    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.15-mac.dmg",
+    "size": 12450751,
+    "sha256": "a06224c68e59d5465553568c97182a55f89cdc9495e8cc5e9f518759d1fe3929",
+    "version": "2026.12.15",
+    "notes": "Editing fixes: pictures move in PDFs printed from Chrome, shadows and small built-in pictures stay with their boxes, edited paragraphs keep their place, tables keep their words. Everything on the device."
   },
   "android": {
     "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.03.1-android.apk",
