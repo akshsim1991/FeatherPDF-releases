@@ -1,40 +1,40 @@
 {
-  "version": "2026.12.15",
-  "date": "15 December 2026",
-  "notes": "Editing fixes: pictures move in PDFs printed from Chrome, shadows and small built-in pictures stay with their boxes, edited paragraphs keep their place, tables keep their words. Everything on the device.",
+  "version": "2026.12.20",
+  "date": "20 December 2026",
+  "notes": "New: Rename file from a tab (right-click on Windows and macOS, long press on Android, iPhone and iPad), with names suggested from the document or typed. Fixed: spaced and justified text no longer cut into pieces after an edit.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-Setup-2026.12.15.exe",
-    "size": 13608788,
-    "sha256": "aa0e92aaf5371fff6d2e00393e3df22b4832caa0e0bf9e3fec196233877fa4e1",
-    "version": "2026.12.15",
-    "notes": "Editing fixes: pictures move in PDFs printed from Chrome, shadows and small built-in pictures stay with their boxes, edited paragraphs keep their place, tables keep their words. Everything on the device."
+    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-Setup-2026.12.20.exe",
+    "size": 13641265,
+    "sha256": "539c5053689cf56169c01ff51f0aaff7d5bf26ee5f1f6457be65a1ae451251fc",
+    "version": "2026.12.20",
+    "notes": "New: Rename file from a tab (right-click on Windows and macOS, long press on Android, iPhone and iPad), with names suggested from the document or typed. Fixed: spaced and justified text no longer cut into pieces after an edit."
   },
   "mac": {
-    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.15-mac.dmg",
-    "size": 12450751,
-    "sha256": "a06224c68e59d5465553568c97182a55f89cdc9495e8cc5e9f518759d1fe3929",
-    "version": "2026.12.15",
-    "notes": "Editing fixes: pictures move in PDFs printed from Chrome, shadows and small built-in pictures stay with their boxes, edited paragraphs keep their place, tables keep their words. Everything on the device."
+    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.20-mac.dmg",
+    "size": 12525820,
+    "sha256": "54372c910b5210f4061e4ae289e69b14c842cd4c5d1cdee34d6147445bd87149",
+    "version": "2026.12.20",
+    "notes": "New: Rename file from a tab (right-click on Windows and macOS, long press on Android, iPhone and iPad), with names suggested from the document or typed. Fixed: spaced and justified text no longer cut into pieces after an edit."
   },
   "android": {
-    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.15-android.apk",
-    "size": 9904037,
-    "sha256": "66caad860e4cc5edc328092bbf5d8416c6d254b7ac904cab08120a694d522acc",
-    "version": "2026.12.15",
-    "notes": "Editing fixes: pictures move in PDFs printed from Chrome, shadows and small built-in pictures stay with their boxes, edited paragraphs keep their place, tables keep their words. Everything on the device."
+    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.20-android.apk",
+    "size": 9953189,
+    "sha256": "1426ae42c59347d6851a1965f90fecb3d66c524234d5a65ba770c839616eb3ac",
+    "version": "2026.12.20",
+    "notes": "New: Rename file from a tab (right-click on Windows and macOS, long press on Android, iPhone and iPad), with names suggested from the document or typed. Fixed: spaced and justified text no longer cut into pieces after an edit."
   },
   "ios": {
-    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.15-ios.ipa",
-    "size": 4655779,
-    "sha256": "743202edee3c09b6d69c14d6fd064907953ebe399c121cfaba25301dc97e0959",
-    "version": "2026.12.15",
-    "notes": "Editing fixes: pictures move in PDFs printed from Chrome, shadows and small built-in pictures stay with their boxes, edited paragraphs keep their place, tables keep their words. Everything on the device."
+    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.20-ios.ipa",
+    "size": 4684904,
+    "sha256": "34affe347ed9751f92082a02e5e9cfdaa4540941bc8d0750a2885767e614005d",
+    "version": "2026.12.20",
+    "notes": "New: Rename file from a tab (right-click on Windows and macOS, long press on Android, iPhone and iPad), with names suggested from the document or typed. Fixed: spaced and justified text no longer cut into pieces after an edit."
   },
   "android32": {
-    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.15-android-32bit.apk",
-    "size": 6911415,
-    "sha256": "9f7c82b14db242e80ef5c793086bfa98ab00d8ec8552a5b3c96ad43229ab837c",
-    "version": "2026.12.15",
-    "notes": "Editing fixes: pictures move in PDFs printed from Chrome, shadows and small built-in pictures stay with their boxes, edited paragraphs keep their place, tables keep their words. Everything on the device."
+    "url": "https://raw.githubusercontent.com/akshsim1991/FeatherPDF-releases/main/FeatherPDF-2026.12.20-android-32bit.apk",
+    "size": 6944183,
+    "sha256": "bd8fc642801dce4993cd8b02fc7a9ea8c68b4a2f63eefb840f4eec358e827dee",
+    "version": "2026.12.20",
+    "notes": "New: Rename file from a tab (right-click on Windows and macOS, long press on Android, iPhone and iPad), with names suggested from the document or typed. Fixed: spaced and justified text no longer cut into pieces after an edit."
   }
 }
